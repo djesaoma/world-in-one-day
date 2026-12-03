@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1024, initial-scale=1">
+  <title>THE WORLD IN ONE DAY — 3 December 2026</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f3ea;
+      --ink: #111111;
+      --red: #b91c1c;
+      font-synthesis: none;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      width: 1024px;
+      height: 1024px;
+      overflow: hidden;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: "Noto Sans", Helvetica, Arial, sans-serif;
+      font-kerning: normal;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .front-page {
+      display: grid;
+      grid-template-rows: 100px 296px 368px 124px 136px;
+      width: 1024px;
+      height: 1024px;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .masthead {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 24px 8px;
+      text-align: center;
+    }
+
+    .masthead::after {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 8px;
+      border-top: 3px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+      content: "";
+    }
+
+    .masthead h1 {
+      margin: 0;
+      font-family: "Noto Serif", Georgia, serif;
+      font-size: 60px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .masthead p {
+      margin: 5px 0 0;
+      font-size: 19px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      line-height: 22px;
+      white-space: nowrap;
+    }
+
+    .hero {
+      overflow: hidden;
+      padding: 25px 36px 20px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .hero .kicker {
+      margin: 0 0 5px;
+      font-size: 19px;
+      line-height: 24px;
+    }
+
+    .hero h2 {
+      margin: 0;
+      font-family: "Noto Serif", Georgia, serif;
+      font-size: 76px;
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .hero .sub {
+      max-width: 950px;
+      margin: 8px 0 0;
+      font-size: 22px;
+      line-height: 1.45;
+    }
+
+    .kicker {
+      color: var(--red);
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .secondary {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: repeat(2, minmax(0, 1fr));
+      column-gap: 28px;
+      row-gap: 12px;
+      overflow: hidden;
+      padding: 8px 36px 16px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .story {
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .story .kicker {
+      margin: 0 0 4px;
+      font-size: 15px;
+      line-height: 18px;
+    }
+
+    .story h3 {
+      display: -webkit-box;
+      overflow: hidden;
+      margin: 0 0 4px;
+      font-family: "Noto Serif", Georgia, serif;
+      font-size: 29px;
+      font-weight: 800;
+      line-height: 1.08;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    .story .sub {
+      display: -webkit-box;
+      overflow: hidden;
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.4;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    .lower {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 28px;
+      overflow: hidden;
+      padding: 8px 36px 10px;
+    }
+
+    .lower .kicker {
+      margin: 0 0 3px;
+      font-size: 15px;
+      line-height: 18px;
+    }
+
+    .lower h3 {
+      margin: 0 0 4px;
+      font-family: "Noto Serif", Georgia, serif;
+      font-size: 23px;
+      font-weight: 800;
+      line-height: 1.08;
+    }
+
+    .lower .sub {
+      display: -webkit-box;
+      overflow: hidden;
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.4;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    .ticker {
+      overflow: hidden;
+      padding: 12px 36px;
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .ticker-label {
+      margin: 0 0 5px;
+      color: var(--red);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      line-height: 20px;
+    }
+
+    .ticker-items {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.25;
+      overflow-wrap: normal;
+    }
+  </style>
+</head>
+<body>
+  <main class="front-page" aria-label="Newspaper front page: world news for Thursday, 3 December 2026">
+    <header class="masthead">
+      <h1>THE WORLD IN ONE DAY</h1>
+      <p>THURSDAY, 3 DECEMBER 2026 — WORLD NEWS IN A SINGLE IMAGE</p>
+    </header>
+
+    <article class="hero">
+      <p class="kicker">CHINA · NORTH KOREA</p>
+      <h2>KIM IN BEIJING</h2>
+      <p class="sub">First state visit by a North Korean leader since 1982 — Xi Jinping and Kim Jong Un show unity, with tensions over Russia and Trump running underneath.</p>
+    </article>
+
+    <section class="secondary" aria-label="World news">
+      <article class="story">
+        <p class="kicker">OBITUARY · BUSINESS</p>
+        <h3>BUFFETT DEAD AT 96</h3>
+        <p class="sub">Berkshire Hathaway's legendary investor dies; tributes pour in from world leaders and markets.</p>
+      </article>
+      <article class="story">
+        <p class="kicker">SPACE · ARMS RACE</p>
+        <h3>CHINA TESTED A SPACE WEAPON</h3>
+        <p class="sub">Pentagon confirms an October low-orbit test; US warns of a growing threat to national security.</p>
+      </article>
+      <article class="story">
+        <p class="kicker">TECH · TRADE</p>
+        <h3>NVIDIA CHIPS REACHED CHINA</h3>
+        <p class="sub">CEO Jensen Huang grilled on Capitol Hill as top lawyer faces lawmakers over export curbs.</p>
+      </article>
+      <article class="story">
+        <p class="kicker">UKRAINE · NATO</p>
+        <h3>RUBIO WARNS OF SPILLOVER</h3>
+        <p class="sub">Russia strikes Kyiv, killing 17; 60 Patriot interceptors await US approval as NATO meets.</p>
+      </article>
+    </section>
+
+    <section class="lower" aria-label="More world news">
+      <article>
+        <p class="kicker">ISRAEL · WEST BANK</p>
+        <h3>Israel demolishes six settler outposts</h3>
+        <p class="sub">Rare crackdown after surging settler attacks; 13 settlers arrested near Ramallah.</p>
+      </article>
+      <article>
+        <p class="kicker">SYRIA · WASHINGTON</p>
+        <h3>Trump clears Syria for US military aid</h3>
+        <p class="sub">Latest step to normalise ties with Damascus after Assad's fall.</p>
+      </article>
+    </section>
+
+    <footer class="ticker">
+      <p class="ticker-label">ALSO TODAY</p>
+      <p class="ticker-items">Bitcoin below $60,000 • Yen breaks 160 per dollar • COP31 opens split over fossil fuels • Germany plans €6.7bn space defence • Epstein estate $35m deal approved • Nobel Peace chief denied new term • Michael Caine dies at 93 • Oxford word of the year: 'slopaganda' • India passes Delimitation Bill • Riyadh blast rattles Saudi capital</p>
+    </footer>
+  </main>
+</body>
+</html>

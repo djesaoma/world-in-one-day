@@ -1,0 +1,60 @@
+{
+  "masthead": {
+    "title": "THE WORLD IN ONE DAY",
+    "date": "THURSDAY, 3 DECEMBER 2026 — WORLD NEWS IN A SINGLE IMAGE"
+  },
+  "hero": {
+    "kicker": "CHINA · NORTH KOREA",
+    "headline": "KIM IN BEIJING",
+    "sub": "First state visit by a North Korean leader since 1982 — Xi Jinping and Kim Jong Un show unity, with tensions over Russia and Trump running underneath."
+  },
+  "secondary": [
+    {
+      "kicker": "OBITUARY · BUSINESS",
+      "headline": "BUFFETT DEAD AT 96",
+      "sub": "Berkshire Hathaway's legendary investor dies; tributes pour in from world leaders and markets."
+    },
+    {
+      "kicker": "SPACE · ARMS RACE",
+      "headline": "CHINA TESTED A SPACE WEAPON",
+      "sub": "Pentagon confirms an October low-orbit test; US warns of a growing threat to national security."
+    },
+    {
+      "kicker": "TECH · TRADE",
+      "headline": "NVIDIA CHIPS REACHED CHINA",
+      "sub": "CEO Jensen Huang grilled on Capitol Hill as top lawyer faces lawmakers over export curbs."
+    },
+    {
+      "kicker": "UKRAINE · NATO",
+      "headline": "RUBIO WARNS OF SPILLOVER",
+      "sub": "Russia strikes Kyiv, killing 17; 60 Patriot interceptors await US approval as NATO meets."
+    }
+  ],
+  "lower": [
+    {
+      "kicker": "ISRAEL · WEST BANK",
+      "headline": "Israel demolishes six settler outposts",
+      "sub": "Rare crackdown after surging settler attacks; 13 settlers arrested near Ramallah."
+    },
+    {
+      "kicker": "SYRIA · WASHINGTON",
+      "headline": "Trump clears Syria for US military aid",
+      "sub": "Latest step to normalise ties with Damascus after Assad's fall."
+    }
+  ],
+  "ticker": {
+    "label": "ALSO TODAY",
+    "items": [
+      "Bitcoin below $60,000",
+      "Yen breaks 160 per dollar",
+      "COP31 opens split over fossil fuels",
+      "Germany plans €6.7bn space defence",
+      "Epstein estate $35m deal approved",
+      "Nobel Peace chief denied new term",
+      "Michael Caine dies at 93",
+      "Oxford word of the year: 'slopaganda'",
+      "India passes Delimitation Bill",
+      "Riyadh blast rattles Saudi capital"
+    ]
+  }
+}
